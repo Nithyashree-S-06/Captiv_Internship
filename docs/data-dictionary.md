@@ -132,6 +132,7 @@ Stores incidents associated with engagements and tracks their severity, category
 | reported_at | TIMESTAMP | None | Date and time when the incident was reported. |
 | resolved_at | TIMESTAMP | None | Date and time when the incident was resolved. |
 | incident_category | VARCHAR(100) | None | Category used to classify the incident. |
+| investigation_details | TEXT | None | Detailed notes about the investigation, findings and actions taken to resolve the incident. |
 
 ---
 
